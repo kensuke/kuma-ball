@@ -25,6 +25,10 @@ https://github.com/kensuke/kuma-ball/commit/4decc70d634b69b05b39692ccfa3c26aac6c
 （ランキング無効化してみました）<br />
 <br />
 
+あれ？<br />
+ローカル環境で実行すると不具合が再現しない・・？ｗ<br />
+<br />
+
 <hr />
 
 あれ？<br />

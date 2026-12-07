@@ -8,3 +8,6 @@
 
 とりあえずぬるぽが出ていたところを様子見・暫定修正<br />
 ただし、本質はそこではないと思う<br />
+
+修正箇所
+https://github.com/kensuke/kuma-ball/commit/4decc70d634b69b05b39692ccfa3c26aac6c581c

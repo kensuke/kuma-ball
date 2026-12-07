@@ -1554,8 +1554,8 @@ let gt = 0, gains = [], dpsShownAt = -1, curDps = 0;
 let best = { best: 0, last: null }; try { Object.assign(best, JSON.parse(localStorage.getItem('karakuri_best') || '{}')); } catch (_) {}
 
 // ぬるぽ
-//const dpsTxt = v => (v == null ? 0 : (v < 10 ? v.toFixed(1) : fmt(Math.round(v))));
-const dpsTxt = v => (v < 10 ? v.toFixed(1) : fmt(Math.round(v)));
+//const dpsTxt = v => (v < 10 ? v.toFixed(1) : fmt(Math.round(v)));
+const dpsTxt = v => (v == null ? 0 : (v < 10 ? v.toFixed(1) : fmt(Math.round(v))));
 
 function showBest() { document.getElementById('best').textContent = '自己ベスト ' + dpsTxt(best.best) + ' シルバー/秒' + (best.last != null ? '　前回 ' + dpsTxt(best.last) : ''); }
 showBest();

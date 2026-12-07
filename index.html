@@ -914,8 +914,12 @@ function refreshTools() { if (bulk) return; drawThumbs();
   const ne = document.getElementById('shopNext'); if (ne) ne.textContent = nx ? '次に出るギミック：' + PARTS[nx].name + '（これまでに稼いだシルバーが ' + fmt(PARTS[nx].unlock) + ' になったら。今 ' + fmt(w.earned || 0) + '）' : 'ギミックは全部出ている';
   if (typeof showKumaLevel === 'function') { showKumaLevel(); showLegend(); }
 }
-const RANK_URL = 'https://script.google.com/macros/s/AKfycbxbSqUs4HhiZWjNPLofaX3RqGhJr75HG4nzQSmAJUMBmVDJ6rzE6Ir_IMCbPqKcHiq5Rw/exec';
-const NO_NAME = '名無しの玉打ちクマ';
+
+// ランキング無効
+//const RANK_URL = 'https://script.google.com/macros/s/AKfycbxbSqUs4HhiZWjNPLofaX3RqGhJr75HG4nzQSmAJUMBmVDJ6rzE6Ir_IMCbPqKcHiq5Rw/exec';
+const RANK_URL = null;
+
+const NO_NAME = '名無しの玉打ちクマ';  
 const RANK_SEASON = 2;
 const named = () => !!(pname && pname.trim() && pname.trim() !== NO_NAME);
 let paused = false, started = false, pid = '', pname = null, msBest = MILESTONES.map(() => null), rankData = null, rankState = 'none';
